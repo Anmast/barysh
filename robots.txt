@@ -1,0 +1,6 @@
+cat > ~/barush/public_html/public/robots.txt << 'EOF'
+User-agent: *
+Allow: /
+
+Sitemap: https://aahi.ru/sitemap.xml
+EOF
