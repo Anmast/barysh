@@ -17,10 +17,11 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
-.env
-/vendor/
-/node_modules/
 /storage/*
 !/storage/.gitignore
 /bootstrap/cache/*
 !/bootstrap/cache/.gitignore
+
+# OS junk
+Thumbs.db
+Desktop.ini
